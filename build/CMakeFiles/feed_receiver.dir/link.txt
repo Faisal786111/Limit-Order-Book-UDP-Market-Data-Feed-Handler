@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/feed_receiver.dir/link.d CMakeFiles/feed_receiver.dir/src/feed_receiver.cpp.o -o feed_receiver  liborderbook.a

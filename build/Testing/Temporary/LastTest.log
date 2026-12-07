@@ -1,0 +1,19 @@
+Start testing: Dec 07 14:03 UTC
+----------------------------------------------------------
+1/1 Testing: order_book_tests
+1/1 Test: order_book_tests
+Command: "/mnt/c/Users/khajm/Downloads/limit-order-book-udp/limit-order-book-udp/build/unit_tests"
+Directory: /mnt/c/Users/khajm/Downloads/limit-order-book-udp/limit-order-book-udp/build
+"order_book_tests" start time: Dec 07 14:03 UTC
+Output:
+----------------------------------------------------------
+All order-book tests passed.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"order_book_tests" end time: Dec 07 14:03 UTC
+"order_book_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 07 14:03 UTC
